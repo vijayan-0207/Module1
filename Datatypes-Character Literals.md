@@ -9,6 +9,8 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 
-## Output
+print('T')
+print('a')
 
-## Result
+## Output
+![alt text](image.png)

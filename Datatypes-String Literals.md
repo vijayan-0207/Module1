@@ -10,6 +10,14 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+a = "Hello"
+b = 'Python'
+
+print(a)
+print(b)
+print(a + " " + b)
+
+
 ## Output
 
-## Result
+![alt text](image-4.png)
