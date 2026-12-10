@@ -1,0 +1,3 @@
+
+print('T')
+print('a')
