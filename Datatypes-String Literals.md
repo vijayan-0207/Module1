@@ -9,7 +9,7 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-
+```
 a = "Hello"
 b = 'Python'
 
@@ -17,7 +17,7 @@ print(a)
 print(b)
 print(a + " " + b)
 
-
+```
 ## Output
 
 ![alt text](image-4.png)
